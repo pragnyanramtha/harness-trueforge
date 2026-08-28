@@ -1,0 +1,45 @@
+{
+  "project": "demo-app",
+  "dependencies": [
+    {
+      "name": "expresss",
+      "version": "^1.0.0",
+      "flags": {
+        "typosquat": { "risk": 1.0, "detail": "Levenshtein distance 1 from express (top-1000 npm)" },
+        "cve": { "risk": 0.0, "detail": "no known CVE" },
+        "abandoned": { "risk": 0.2, "detail": "low release cadence" },
+        "license": { "risk": 0.0, "detail": "MIT" }
+      }
+    },
+    {
+      "name": "left-pad",
+      "version": "0.0.3",
+      "flags": {
+        "typosquat": { "risk": 0.0, "detail": "legitimate name" },
+        "cve": { "risk": 0.0, "detail": "no known CVE" },
+        "abandoned": { "risk": 1.0, "detail": "no release in 12+ months, single maintainer" },
+        "license": { "risk": 0.0, "detail": "WTFPL" }
+      }
+    },
+    {
+      "name": "lodash",
+      "version": "4.17.20",
+      "flags": {
+        "typosquat": { "risk": 0.0, "detail": "legitimate name" },
+        "cve": { "risk": 1.0, "detail": "CVE-2021-23337 prototype pollution, fixed in 4.17.21" },
+        "abandoned": { "risk": 0.0, "detail": "actively maintained" },
+        "license": { "risk": 0.0, "detail": "MIT" }
+      }
+    },
+    {
+      "name": "gpl-violator",
+      "version": "^2.1.0",
+      "flags": {
+        "typosquat": { "risk": 0.0, "detail": "legitimate name" },
+        "cve": { "risk": 0.0, "detail": "no known CVE" },
+        "abandoned": { "risk": 0.0, "detail": "actively maintained" },
+        "license": { "risk": 1.0, "detail": "GPL-3 copyleft conflicts with MIT distribution model" }
+      }
+    }
+  ]
+}
