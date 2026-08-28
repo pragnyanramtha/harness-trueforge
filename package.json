@@ -1,0 +1,25 @@
+{
+  "name": "shadowdeps-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ShadowDeps — Supply-Chain Sentinel. TypeScript SDK wrapper + sandbox scorer for the TrueForge agent harness.",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "score": "python3 src/sandbox-scorer.py",
+    "score:demo": "python3 src/sandbox-scorer.py examples/vulnerable/findings.demo.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "optionalDependencies": {
+    "@truefoundry/trueforge-core": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}

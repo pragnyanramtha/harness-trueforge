@@ -1,0 +1,20 @@
+{
+  "name": "demo-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable demo manifest for the ShadowDeps supply-chain audit.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "expresss": "^1.0.0",
+    "left-pad": "0.0.3",
+    "lodash": "4.17.20",
+    "gpl-violator": "^2.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,21 @@
+[project]
+name = "demo-app"
+version = "1.0.0"
+description = "Intentionally vulnerable demo manifest for the ShadowDeps supply-chain audit."
+requires-python = ">=3.9"
+dependencies = [
+    "requests==2.31.0",
+    "reqeusts==2.31.0",
+    "urllib3==1.26.4",
+    "mit-licensed==1.0.0",
+    "abandoned-pkg==0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==7.4.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
